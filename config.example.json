@@ -1,0 +1,6 @@
+{
+  "api_url": "http://localhost:3001",
+  "server_id": "srv-...",
+  "agent_token": "replace-with-generated-token",
+  "interval_seconds": 5
+}

@@ -1,0 +1,2 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkingsystemFont, "Segoe UI", sans-serif; color:#263238; background:#eeede8; font-synthesis:none; text-rendering:optimizeLegibility; }
+*{box-sizing:border-box} body{margin:0;min-width:320px;min-height:100vh} button,input{font:inherit} button,a{cursor:pointer} a{text-decoration:none}
